@@ -1,0 +1,379 @@
+order_id,order_date,customer_id,product,category,region,quantity,unit_price,unit_cost,discount,payment_method
+API-1-162,2024-01-02,1,Blue Frock,API Products,South,4,29.99,19.49,0.1213,Cash
+API-1-113,2024-01-02,1,Generic Motorcycle,API Products,South,3,3999.99,2599.99,0.121,Cash
+API-1-122,2024-01-02,1,iPhone 6,API Products,South,3,299.99,194.99,0.0669,Cash
+API-1-138,2024-01-02,1,Baseball Ball,API Products,South,2,8.99,5.84,0.0171,Cash
+API-2-86,2024-01-03,2,Man Short Sleeve Shirt,API Products,East,5,19.99,12.99,0.0683,Bank Transfer
+API-2-104,2024-01-03,2,Apple iPhone Charger,API Products,East,2,19.99,12.99,0.1852,Bank Transfer
+API-3-24,2024-01-04,3,Fish Steak,API Products,West,1,14.99,9.74,0.042300000000000004,PayPal
+API-3-123,2024-01-04,3,iPhone 13 Pro,API Products,West,1,1099.99,714.99,0.09369999999999999,PayPal
+API-3-129,2024-01-04,3,Realme X,API Products,West,1,299.99,194.99,0.0695,PayPal
+API-3-86,2024-01-04,3,Man Short Sleeve Shirt,API Products,West,5,19.99,12.99,0.0683,PayPal
+API-3-8,2024-01-04,3,Dior J'adore,API Products,West,2,89.99,58.49,0.1472,PayPal
+API-3-157,2024-01-04,3,Party Glasses,API Products,West,5,19.99,12.99,0.11220000000000001,PayPal
+API-4-92,2024-01-05,4,Sports Sneakers Off White Red,API Products,Central,3,109.99,71.49,0.0004,Credit Card
+API-4-8,2024-01-05,4,Dior J'adore,API Products,Central,4,89.99,58.49,0.1472,Credit Card
+API-5-161,2024-01-06,5,Samsung Galaxy Tab White,API Products,North,4,349.99,227.49,0.182,Cash
+API-5-39,2024-01-06,5,Soft Drinks,API Products,North,4,1.99,1.29,0.1748,Cash
+API-5-3,2024-01-06,5,Powder Canister,API Products,North,4,14.99,9.74,0.0984,Cash
+API-6-192,2024-01-07,6,Rolex Datejust Women,API Products,South,5,10999.99,7149.99,0.1594,Bank Transfer
+API-6-130,2024-01-07,6,Realme XT,API Products,South,1,349.99,227.49,0.1151,Bank Transfer
+API-6-155,2024-01-07,6,Classic Sun Glasses,API Products,South,4,24.99,16.24,0.049400000000000006,Bank Transfer
+API-6-42,2024-01-07,6,Water,API Products,South,4,0.99,0.64,0.1492,Bank Transfer
+API-7-56,2024-01-08,7,Electric Stove,API Products,East,1,49.99,32.49,0.1404,PayPal
+API-7-136,2024-01-08,7,Vivo X21,API Products,East,1,499.99,324.99,0.1741,PayPal
+API-7-9,2024-01-08,7,Dolce Shine Eau de,API Products,East,2,69.99,45.49,0.0062,PayPal
+API-7-120,2024-01-08,7,Vaseline Men Body and Face Lotion,API Products,East,4,9.99,6.49,0.13390000000000002,PayPal
+API-7-56,2024-01-08,7,Electric Stove,API Products,East,1,49.99,32.49,0.1404,PayPal
+API-7-90,2024-01-08,7,Puma Future Rider Trainers,API Products,East,5,89.99,58.49,0.042,PayPal
+API-8-18,2024-01-09,8,Cat Food,API Products,West,2,8.99,5.84,0.0958,Credit Card
+API-8-50,2024-01-09,8,Black Whisk,API Products,West,3,9.99,6.49,0.1024,Credit Card
+API-8-162,2024-01-09,8,Blue Frock,API Products,West,4,29.99,19.49,0.1213,Credit Card
+API-8-11,2024-01-09,8,Annibale Colombo Bed,API Products,West,3,1899.99,1234.99,0.0857,Credit Card
+API-8-108,2024-01-09,8,iPhone 12 Silicone Case with MagSafe Plum,API Products,West,4,29.99,19.49,0.13849999999999998,Credit Card
+API-8-106,2024-01-09,8,Apple Watch Series 4 Gold,API Products,West,1,349.99,227.49,0.1202,Credit Card
+API-9-1,2024-01-10,9,Essence Mascara Lash Princess,API Products,Central,3,9.99,6.49,0.1048,Cash
+API-9-98,2024-01-10,9,Rolex Submariner Watch,API Products,Central,2,13999.99,9099.99,0.050499999999999996,Cash
+API-9-132,2024-01-10,9,Samsung Galaxy S8,API Products,Central,3,499.99,324.99,0.1945,Cash
+API-9-90,2024-01-10,9,Puma Future Rider Trainers,API Products,Central,2,89.99,58.49,0.042,Cash
+API-10-41,2024-01-11,10,Tissue Paper Box,API Products,North,1,2.49,1.62,0.1328,Bank Transfer
+API-10-108,2024-01-11,10,iPhone 12 Silicone Case with MagSafe Plum,API Products,North,5,29.99,19.49,0.13849999999999998,Bank Transfer
+API-11-115,2024-01-12,11,MotoGP CI.H1,API Products,South,4,14999.99,9749.99,0.0692,PayPal
+API-11-101,2024-01-12,11,Apple AirPods Max Silver,API Products,South,2,549.99,357.49,0.1367,PayPal
+API-11-55,2024-01-12,11,Egg Slicer,API Products,South,4,6.99,4.54,0.1476,PayPal
+API-11-25,2024-01-12,11,Green Bell Pepper,API Products,South,3,1.29,0.84,0.0016,PayPal
+API-11-161,2024-01-12,11,Samsung Galaxy Tab White,API Products,South,2,349.99,227.49,0.182,PayPal
+API-12-117,2024-01-13,12,Sportbike Motorcycle,API Products,East,1,7499.99,4874.99,0.1158,Credit Card
+API-12-28,2024-01-13,12,Ice Cream,API Products,East,5,5.49,3.57,0.08689999999999999,Credit Card
+API-12-98,2024-01-13,12,Rolex Submariner Watch,API Products,East,2,13999.99,9099.99,0.050499999999999996,Credit Card
+API-12-8,2024-01-13,12,Dior J'adore,API Products,East,1,89.99,58.49,0.1472,Credit Card
+API-12-162,2024-01-13,12,Blue Frock,API Products,East,5,29.99,19.49,0.1213,Credit Card
+API-12-14,2024-01-13,12,Knoll Saarinen Executive Conference Chair,API Products,East,4,499.99,324.99,0.020099999999999996,Credit Card
+API-13-35,2024-01-14,13,Potatoes,API Products,West,2,2.29,1.49,0.0538,Cash
+API-13-23,2024-01-14,13,Eggs,API Products,West,4,2.99,1.94,0.1105,Cash
+API-14-44,2024-01-15,14,Family Tree Photo Frame,API Products,Central,4,29.99,19.49,0.1487,Bank Transfer
+API-14-68,2024-01-15,14,Pan,API Products,Central,1,24.99,16.24,0.03,Bank Transfer
+API-14-65,2024-01-15,14,Lunch Box,API Products,Central,5,12.99,8.44,0.10339999999999999,Bank Transfer
+API-15-61,2024-01-16,15,Hand Blender,API Products,North,2,34.99,22.74,0.1702,PayPal
+API-15-105,2024-01-16,15,Apple MagSafe Battery Pack,API Products,North,1,99.99,64.99,0.17170000000000002,PayPal
+API-15-141,2024-01-16,15,Basketball Rim,API Products,North,2,39.99,25.99,0.0774,PayPal
+API-16-20,2024-01-17,16,Cooking Oil,API Products,South,5,4.99,3.24,0.0933,Credit Card
+API-16-91,2024-01-17,16,Sports Sneakers Off White & Red,API Products,South,3,119.99,77.99,0.049699999999999994,Credit Card
+API-17-123,2024-01-18,17,iPhone 13 Pro,API Products,East,5,1099.99,714.99,0.09369999999999999,Cash
+API-17-137,2024-01-18,17,American Football,API Products,East,1,19.99,12.99,0.0493,Cash
+API-17-25,2024-01-18,17,Green Bell Pepper,API Products,East,5,1.29,0.84,0.0016,Cash
+API-17-26,2024-01-18,17,Green Chili Pepper,API Products,East,5,0.99,0.64,0.01,Cash
+API-18-169,2024-01-19,18,Dodge Hornet GT Plus,API Products,West,5,24999.99,16249.99,0.0263,Bank Transfer
+API-18-193,2024-01-19,18,Watch Gold for Women,API Products,West,5,799.99,519.99,0.1834,Bank Transfer
+API-19-22,2024-01-20,19,Dog Food,API Products,Central,3,10.99,7.14,0.1027,PayPal
+API-19-56,2024-01-20,19,Electric Stove,API Products,Central,1,49.99,32.49,0.1404,PayPal
+API-19-97,2024-01-20,19,Rolex Datejust,API Products,Central,2,10999.99,7149.99,0.0373,PayPal
+API-19-71,2024-01-20,19,Silver Pot With Glass Cap,API Products,Central,1,39.99,25.99,0.057,PayPal
+API-19-69,2024-01-20,19,Plate,API Products,Central,5,3.99,2.59,0.0731,PayPal
+API-20-123,2024-01-21,20,iPhone 13 Pro,API Products,North,4,1099.99,714.99,0.09369999999999999,Credit Card
+API-20-36,2024-01-21,20,Protein Powder,API Products,North,3,19.99,12.99,0.0759,Credit Card
+API-20-146,2024-01-21,20,Feather Shuttlecock,API Products,North,2,5.99,3.89,0.029500000000000002,Credit Card
+API-20-89,2024-01-21,20,Nike Baseball Cleats,API Products,North,3,79.99,51.99,0.1804,Credit Card
+API-21-79,2024-01-22,21,Asus Zenbook Pro Dual Screen Laptop,API Products,South,1,1799.99,1169.99,0.1114,Cash
+API-21-164,2024-01-22,21,Gray Dress,API Products,South,4,34.99,22.74,0.14279999999999998,Cash
+API-21-192,2024-01-22,21,Rolex Datejust Women,API Products,South,1,10999.99,7149.99,0.1594,Cash
+API-22-16,2024-01-23,22,Apple,API Products,East,4,1.99,1.29,0.12619999999999998,Bank Transfer
+API-22-92,2024-01-23,22,Sports Sneakers Off White Red,API Products,East,2,109.99,71.49,0.0004,Bank Transfer
+API-22-166,2024-01-23,22,Tartan Dress,API Products,East,2,39.99,25.99,0.1295,Bank Transfer
+API-23-127,2024-01-24,23,Oppo K1,API Products,West,5,299.99,194.99,0.18289999999999998,PayPal
+API-23-134,2024-01-24,23,Vivo S1,API Products,West,4,249.99,162.49,0.1017,PayPal
+API-24-117,2024-01-25,24,Sportbike Motorcycle,API Products,Central,4,7499.99,4874.99,0.1158,Credit Card
+API-24-128,2024-01-25,24,Realme C35,API Products,Central,2,149.99,97.49,0.153,Credit Card
+API-25-32,2024-01-26,25,Milk,API Products,North,2,3.49,2.27,0.1374,Cash
+API-25-106,2024-01-26,25,Apple Watch Series 4 Gold,API Products,North,3,349.99,227.49,0.1202,Cash
+API-25-35,2024-01-26,25,Potatoes,API Products,North,5,2.29,1.49,0.0538,Cash
+API-25-110,2024-01-26,25,Selfie Lamp with iPhone,API Products,North,4,14.99,9.74,0.19399999999999998,Cash
+API-25-103,2024-01-26,25,Apple HomePod Mini Cosmic Grey,API Products,North,1,99.99,64.99,0.18100000000000002,Cash
+API-26-122,2024-01-27,26,iPhone 6,API Products,South,3,299.99,194.99,0.0669,Bank Transfer
+API-26-63,2024-01-27,26,Kitchen Sieve,API Products,South,4,7.99,5.19,0.1891,Bank Transfer
+API-26-108,2024-01-27,26,iPhone 12 Silicone Case with MagSafe Plum,API Products,South,4,29.99,19.49,0.13849999999999998,Bank Transfer
+API-26-153,2024-01-27,26,Volleyball,API Products,South,5,11.99,7.79,0.1225,Bank Transfer
+API-27-192,2024-01-28,27,Rolex Datejust Women,API Products,East,4,10999.99,7149.99,0.1594,PayPal
+API-27-97,2024-01-28,27,Rolex Datejust,API Products,East,5,10999.99,7149.99,0.0373,PayPal
+API-27-20,2024-01-28,27,Cooking Oil,API Products,East,3,4.99,3.24,0.0933,PayPal
+API-27-113,2024-01-28,27,Generic Motorcycle,API Products,East,3,3999.99,2599.99,0.121,PayPal
+API-28-182,2024-01-29,28,Green Crystal Earring,API Products,West,5,29.99,19.49,0.1524,Credit Card
+API-28-64,2024-01-29,28,Knife,API Products,West,2,14.99,9.74,0.1886,Credit Card
+API-28-46,2024-01-29,28,Plant Pot,API Products,West,3,14.99,9.74,0.0684,Credit Card
+API-28-185,2024-01-29,28,Black & Brown Slipper,API Products,West,5,19.99,12.99,0.0333,Credit Card
+API-28-175,2024-01-29,28,White Faux Leather Backpack,API Products,West,3,39.99,25.99,0.152,Credit Card
+API-28-81,2024-01-29,28,Lenovo Yoga 920,API Products,West,5,1099.99,714.99,0.0655,Credit Card
+API-29-174,2024-01-30,29,Prada Women Bag,API Products,Central,3,599.99,389.99,0.1409,Cash
+API-29-102,2024-01-30,29,Apple Airpower Wireless Charger,API Products,Central,5,79.99,51.99,0.044800000000000006,Cash
+API-29-48,2024-01-30,29,Bamboo Spatula,API Products,Central,5,7.99,5.19,0.028399999999999998,Cash
+API-29-141,2024-01-30,29,Basketball Rim,API Products,Central,3,39.99,25.99,0.0774,Cash
+API-30-143,2024-01-31,30,Cricket Bat,API Products,North,1,29.99,19.49,0.0329,Bank Transfer
+API-30-135,2024-01-31,30,Vivo V9,API Products,North,2,299.99,194.99,0.17670000000000002,Bank Transfer
+API-30-126,2024-01-31,30,Oppo F19 Pro Plus,API Products,North,1,399.99,259.99,0.1864,Bank Transfer
+API-30-77,2024-01-31,30,Yellow Peeler,API Products,North,1,5.99,3.89,0.12480000000000001,Bank Transfer
+API-30-3,2024-01-31,30,Powder Canister,API Products,North,5,14.99,9.74,0.0984,Bank Transfer
+API-30-170,2024-01-31,30,Durango SXT RWD,API Products,North,5,36999.99,24049.99,0.16440000000000002,Bank Transfer
+API-31-2,2024-02-01,31,Eyeshadow Palette with Mirror,API Products,South,2,19.99,12.99,0.1819,PayPal
+API-31-16,2024-02-01,31,Apple,API Products,South,1,1.99,1.29,0.12619999999999998,PayPal
+API-31-54,2024-02-01,31,Citrus Squeezer Yellow,API Products,South,3,8.99,5.84,0.121,PayPal
+API-31-187,2024-02-01,31,Golden Shoes Woman,API Products,South,3,49.99,32.49,0.1393,PayPal
+API-31-106,2024-02-01,31,Apple Watch Series 4 Gold,API Products,South,3,349.99,227.49,0.1202,PayPal
+API-32-21,2024-02-02,32,Cucumber,API Products,East,5,1.49,0.97,0.0016,Credit Card
+API-32-181,2024-02-02,32,Marni Red & Black Suit,API Products,East,1,179.99,116.99,0.1902,Credit Card
+API-33-175,2024-02-03,33,White Faux Leather Backpack,API Products,West,1,39.99,25.99,0.152,Cash
+API-33-127,2024-02-03,33,Oppo K1,API Products,West,4,299.99,194.99,0.18289999999999998,Cash
+API-33-38,2024-02-03,33,Rice,API Products,West,3,5.99,3.89,0.0929,Cash
+API-33-14,2024-02-03,33,Knoll Saarinen Executive Conference Chair,API Products,West,5,499.99,324.99,0.020099999999999996,Cash
+API-33-43,2024-02-03,33,Decoration Swing,API Products,West,5,59.99,38.99,0.1041,Cash
+API-33-169,2024-02-03,33,Dodge Hornet GT Plus,API Products,West,5,24999.99,16249.99,0.0263,Cash
+API-34-136,2024-02-04,34,Vivo X21,API Products,Central,2,499.99,324.99,0.1741,Bank Transfer
+API-34-100,2024-02-04,34,Apple Airpods,API Products,Central,3,129.99,84.49,0.15539999999999998,Bank Transfer
+API-34-154,2024-02-04,34,Black Sun Glasses,API Products,Central,3,29.99,19.49,0.049400000000000006,Bank Transfer
+API-35-69,2024-02-05,35,Plate,API Products,North,2,3.99,2.59,0.0731,PayPal
+API-35-54,2024-02-05,35,Citrus Squeezer Yellow,API Products,North,1,8.99,5.84,0.121,PayPal
+API-35-181,2024-02-05,35,Marni Red & Black Suit,API Products,North,3,179.99,116.99,0.1902,PayPal
+API-35-55,2024-02-05,35,Egg Slicer,API Products,North,4,6.99,4.54,0.1476,PayPal
+API-35-38,2024-02-05,35,Rice,API Products,North,3,5.99,3.89,0.0929,PayPal
+API-35-67,2024-02-05,35,Mug Tree Stand,API Products,North,1,15.99,10.39,0.0925,PayPal
+API-36-3,2024-02-06,36,Powder Canister,API Products,South,3,14.99,9.74,0.0984,Credit Card
+API-36-138,2024-02-06,36,Baseball Ball,API Products,South,2,8.99,5.84,0.0171,Credit Card
+API-36-72,2024-02-06,36,Slotted Turner,API Products,South,4,8.99,5.84,0.1335,Credit Card
+API-37-141,2024-02-07,37,Basketball Rim,API Products,East,3,39.99,25.99,0.0774,Cash
+API-37-41,2024-02-07,37,Tissue Paper Box,API Products,East,4,2.49,1.62,0.1328,Cash
+API-38-110,2024-02-08,38,Selfie Lamp with iPhone,API Products,West,2,14.99,9.74,0.19399999999999998,Bank Transfer
+API-38-161,2024-02-08,38,Samsung Galaxy Tab White,API Products,West,1,349.99,227.49,0.182,Bank Transfer
+API-38-110,2024-02-08,38,Selfie Lamp with iPhone,API Products,West,2,14.99,9.74,0.19399999999999998,Bank Transfer
+API-39-148,2024-02-09,39,Golf Ball,API Products,Central,2,9.99,6.49,0.17370000000000002,PayPal
+API-39-177,2024-02-09,39,Black Women's Gown,API Products,Central,2,129.99,84.49,0.1048,PayPal
+API-40-154,2024-02-10,40,Black Sun Glasses,API Products,North,3,29.99,19.49,0.049400000000000006,Credit Card
+API-40-77,2024-02-10,40,Yellow Peeler,API Products,North,4,5.99,3.89,0.12480000000000001,Credit Card
+API-40-6,2024-02-10,40,Calvin Klein CK One,API Products,North,3,49.99,32.49,0.0189,Credit Card
+API-41-38,2024-02-11,41,Rice,API Products,South,5,5.99,3.89,0.0929,Cash
+API-41-97,2024-02-11,41,Rolex Datejust,API Products,South,2,10999.99,7149.99,0.0373,Cash
+API-41-139,2024-02-11,41,Baseball Glove,API Products,South,4,24.99,16.24,0.028999999999999998,Cash
+API-41-7,2024-02-11,41,Chanel Coco Noir Eau De,API Products,South,4,129.99,84.49,0.16510000000000002,Cash
+API-41-95,2024-02-11,41,Rolex Cellini Date Black Dial,API Products,South,3,8999.99,5849.99,0.0888,Cash
+API-42-148,2024-02-12,42,Golf Ball,API Products,East,5,9.99,6.49,0.17370000000000002,Bank Transfer
+API-42-17,2024-02-12,42,Beef Steak,API Products,East,4,12.99,8.44,0.09609999999999999,Bank Transfer
+API-42-179,2024-02-12,42,Corset With Black Skirt,API Products,East,2,79.99,51.99,0.1506,Bank Transfer
+API-42-164,2024-02-12,42,Gray Dress,API Products,East,3,34.99,22.74,0.14279999999999998,Bank Transfer
+API-42-7,2024-02-12,42,Chanel Coco Noir Eau De,API Products,East,2,129.99,84.49,0.16510000000000002,Bank Transfer
+API-43-88,2024-02-13,43,Nike Air Jordan 1 Red And Black,API Products,West,5,149.99,97.49,0.0412,PayPal
+API-43-13,2024-02-13,43,Bedside Table African Cherry,API Products,West,2,299.99,194.99,0.1909,PayPal
+API-43-90,2024-02-13,43,Puma Future Rider Trainers,API Products,West,3,89.99,58.49,0.042,PayPal
+API-43-61,2024-02-13,43,Hand Blender,API Products,West,2,34.99,22.74,0.1702,PayPal
+API-44-74,2024-02-14,44,Spoon,API Products,Central,4,4.99,3.24,0.015300000000000001,Credit Card
+API-44-115,2024-02-14,44,MotoGP CI.H1,API Products,Central,3,14999.99,9749.99,0.0692,Credit Card
+API-44-142,2024-02-14,44,Cricket Ball,API Products,Central,1,12.99,8.44,0.0863,Credit Card
+API-44-40,2024-02-14,44,Strawberry,API Products,Central,3,3.99,2.59,0.011200000000000002,Credit Card
+API-44-132,2024-02-14,44,Samsung Galaxy S8,API Products,Central,4,499.99,324.99,0.1945,Credit Card
+API-44-22,2024-02-14,44,Dog Food,API Products,Central,1,10.99,7.14,0.1027,Credit Card
+API-45-168,2024-02-15,45,Charger SXT RWD,API Products,North,4,32999.99,21449.99,0.0823,Cash
+API-45-29,2024-02-15,45,Juice,API Products,North,3,3.99,2.59,0.1206,Cash
+API-45-30,2024-02-15,45,Kiwi,API Products,North,3,2.49,1.62,0.1522,Cash
+API-45-156,2024-02-15,45,Green and Black Glasses,API Products,North,4,34.99,22.74,0.0101,Cash
+API-45-72,2024-02-15,45,Slotted Turner,API Products,North,2,8.99,5.84,0.1335,Cash
+API-45-75,2024-02-15,45,Tray,API Products,North,5,16.99,11.04,0.0748,Cash
+API-46-21,2024-02-16,46,Cucumber,API Products,South,5,1.49,0.97,0.0016,Bank Transfer
+API-46-121,2024-02-16,46,iPhone 5s,API Products,South,3,199.99,129.99,0.1291,Bank Transfer
+API-46-96,2024-02-16,46,Rolex Cellini Moonphase,API Products,South,5,12999.99,8449.99,0.1752,Bank Transfer
+API-46-14,2024-02-16,46,Knoll Saarinen Executive Conference Chair,API Products,South,4,499.99,324.99,0.020099999999999996,Bank Transfer
+API-47-6,2024-02-17,47,Calvin Klein CK One,API Products,East,3,49.99,32.49,0.0189,PayPal
+API-47-164,2024-02-17,47,Gray Dress,API Products,East,4,34.99,22.74,0.14279999999999998,PayPal
+API-47-169,2024-02-17,47,Dodge Hornet GT Plus,API Products,East,2,24999.99,16249.99,0.0263,PayPal
+API-47-92,2024-02-17,47,Sports Sneakers Off White Red,API Products,East,2,109.99,71.49,0.0004,PayPal
+API-47-46,2024-02-17,47,Plant Pot,API Products,East,2,14.99,9.74,0.0684,PayPal
+API-48-140,2024-02-18,48,Basketball,API Products,West,5,14.99,9.74,0.07440000000000001,Credit Card
+API-48-18,2024-02-18,48,Cat Food,API Products,West,4,8.99,5.84,0.0958,Credit Card
+API-49-184,2024-02-19,49,Tropical Earring,API Products,Central,5,19.99,12.99,0.0076,Cash
+API-49-142,2024-02-19,49,Cricket Ball,API Products,Central,5,12.99,8.44,0.0863,Cash
+API-49-15,2024-02-19,49,Wooden Bathroom Sink With Mirror,API Products,Central,5,799.99,519.99,0.08800000000000001,Cash
+API-49-18,2024-02-19,49,Cat Food,API Products,Central,2,8.99,5.84,0.0958,Cash
+API-49-111,2024-02-19,49,Selfie Stick Monopod,API Products,Central,2,12.99,8.44,0.1912,Cash
+API-50-60,2024-02-20,50,Grater Black,API Products,North,5,10.99,7.14,0.0356,Bank Transfer
+API-50-96,2024-02-20,50,Rolex Cellini Moonphase,API Products,North,1,12999.99,8449.99,0.1752,Bank Transfer
+API-50-8,2024-02-20,50,Dior J'adore,API Products,North,1,89.99,58.49,0.1472,Bank Transfer
+API-51-133,2024-02-21,51,Samsung Galaxy S10,API Products,South,5,699.99,454.99,0.0559,PayPal
+API-51-73,2024-02-21,51,Spice Rack,API Products,South,1,19.99,12.99,0.1209,PayPal
+API-51-96,2024-02-21,51,Rolex Cellini Moonphase,API Products,South,1,12999.99,8449.99,0.1752,PayPal
+API-51-98,2024-02-21,51,Rolex Submariner Watch,API Products,South,1,13999.99,9099.99,0.050499999999999996,PayPal
+API-51-116,2024-02-21,51,Scooter Motorcycle,API Products,South,2,2999.99,1949.99,0.06269999999999999,PayPal
+API-52-169,2024-02-22,52,Dodge Hornet GT Plus,API Products,East,5,24999.99,16249.99,0.0263,Credit Card
+API-52-194,2024-02-22,52,Women's Wrist Watch,API Products,East,2,129.99,84.49,0.126,Credit Card
+API-52-4,2024-02-22,52,Red Lipstick,API Products,East,1,12.99,8.44,0.1216,Credit Card
+API-52-114,2024-02-22,52,Kawasaki Z800,API Products,East,1,8999.99,5849.99,0.0977,Credit Card
+API-52-77,2024-02-22,52,Yellow Peeler,API Products,East,5,5.99,3.89,0.12480000000000001,Credit Card
+API-52-185,2024-02-22,52,Black & Brown Slipper,API Products,East,4,19.99,12.99,0.0333,Credit Card
+API-53-159,2024-02-23,53,iPad Mini 2021 Starlight,API Products,West,2,499.99,324.99,0.0364,Cash
+API-53-163,2024-02-23,53,Girl Summer Dress,API Products,West,4,19.99,12.99,0.192,Cash
+API-54-12,2024-02-24,54,Annibale Colombo Sofa,API Products,Central,2,2499.99,1624.99,0.14400000000000002,Bank Transfer
+API-54-78,2024-02-24,54,Apple MacBook Pro 14 Inch Space Grey,API Products,Central,3,1999.99,1299.99,0.046900000000000004,Bank Transfer
+API-55-49,2024-02-25,55,Black Aluminium Cup,API Products,North,3,5.99,3.89,0.1565,PayPal
+API-55-84,2024-02-25,55,Gigabyte Aorus Men Tshirt,API Products,North,1,24.99,16.24,0.009399999999999999,PayPal
+API-56-60,2024-02-26,56,Grater Black,API Products,South,2,10.99,7.14,0.0356,Credit Card
+API-56-99,2024-02-26,56,Amazon Echo Plus,API Products,South,1,99.99,64.99,0.1207,Credit Card
+API-57-88,2024-02-27,57,Nike Air Jordan 1 Red And Black,API Products,East,5,149.99,97.49,0.0412,Cash
+API-57-100,2024-02-27,57,Apple Airpods,API Products,East,4,129.99,84.49,0.15539999999999998,Cash
+API-58-174,2024-02-28,58,Prada Women Bag,API Products,West,2,599.99,389.99,0.1409,Bank Transfer
+API-58-142,2024-02-28,58,Cricket Ball,API Products,West,1,12.99,8.44,0.0863,Bank Transfer
+API-59-170,2024-02-29,59,Durango SXT RWD,API Products,Central,2,36999.99,24049.99,0.16440000000000002,PayPal
+API-59-145,2024-02-29,59,Cricket Wicket,API Products,Central,1,29.99,19.49,0.1693,PayPal
+API-60-82,2024-03-01,60,New DELL XPS 13 9300 Laptop,API Products,North,5,1499.99,974.99,0.1189,Credit Card
+API-60-149,2024-03-01,60,Iron Golf,API Products,North,3,49.99,32.49,0.0653,Credit Card
+API-61-66,2024-03-02,61,Microwave Oven,API Products,South,4,89.99,58.49,0.1213,Cash
+API-61-119,2024-03-02,61,Olay Ultra Moisture Shea Butter Body Wash,API Products,South,4,12.99,8.44,0.16390000000000002,Cash
+API-61-107,2024-03-02,61,Beats Flex Wireless Earphones,API Products,South,3,49.99,32.49,0.057300000000000004,Cash
+API-61-166,2024-03-02,61,Tartan Dress,API Products,South,2,39.99,25.99,0.1295,Cash
+API-61-42,2024-03-02,61,Water,API Products,South,1,0.99,0.64,0.1492,Cash
+API-62-133,2024-03-03,62,Samsung Galaxy S10,API Products,East,4,699.99,454.99,0.0559,Bank Transfer
+API-62-53,2024-03-03,62,Chopping Board,API Products,East,4,12.99,8.44,0.0803,Bank Transfer
+API-63-153,2024-03-04,63,Volleyball,API Products,West,1,11.99,7.79,0.1225,PayPal
+API-63-179,2024-03-04,63,Corset With Black Skirt,API Products,West,2,79.99,51.99,0.1506,PayPal
+API-63-129,2024-03-04,63,Realme X,API Products,West,1,299.99,194.99,0.0695,PayPal
+API-63-19,2024-03-04,63,Chicken Meat,API Products,West,4,9.99,6.49,0.13699999999999998,PayPal
+API-64-79,2024-03-05,64,Asus Zenbook Pro Dual Screen Laptop,API Products,Central,3,1799.99,1169.99,0.1114,Credit Card
+API-64-21,2024-03-05,64,Cucumber,API Products,Central,2,1.49,0.97,0.0016,Credit Card
+API-64-73,2024-03-05,64,Spice Rack,API Products,Central,4,19.99,12.99,0.1209,Credit Card
+API-64-9,2024-03-05,64,Dolce Shine Eau de,API Products,Central,5,69.99,45.49,0.0062,Credit Card
+API-64-175,2024-03-05,64,White Faux Leather Backpack,API Products,Central,5,39.99,25.99,0.152,Credit Card
+API-65-130,2024-03-06,65,Realme XT,API Products,North,4,349.99,227.49,0.1151,Cash
+API-65-93,2024-03-06,65,Brown Leather Belt Watch,API Products,North,1,89.99,58.49,0.0599,Cash
+API-65-175,2024-03-06,65,White Faux Leather Backpack,API Products,North,5,39.99,25.99,0.152,Cash
+API-65-87,2024-03-06,65,Men Check Shirt,API Products,North,1,27.99,18.19,0.11380000000000001,Cash
+API-66-193,2024-03-07,66,Watch Gold for Women,API Products,South,2,799.99,519.99,0.1834,Bank Transfer
+API-66-160,2024-03-07,66,Samsung Galaxy Tab S8 Plus Grey,API Products,South,1,599.99,389.99,0.1331,Bank Transfer
+API-66-37,2024-03-07,66,Red Onions,API Products,South,3,1.99,1.29,0.099,Bank Transfer
+API-66-178,2024-03-07,66,Corset Leather With Skirt,API Products,South,1,89.99,58.49,0.16260000000000002,Bank Transfer
+API-67-135,2024-03-08,67,Vivo V9,API Products,East,1,299.99,194.99,0.17670000000000002,PayPal
+API-67-9,2024-03-08,67,Dolce Shine Eau de,API Products,East,2,69.99,45.49,0.0062,PayPal
+API-67-29,2024-03-08,67,Juice,API Products,East,1,3.99,2.59,0.1206,PayPal
+API-68-65,2024-03-09,68,Lunch Box,API Products,West,2,12.99,8.44,0.10339999999999999,Credit Card
+API-68-164,2024-03-09,68,Gray Dress,API Products,West,5,34.99,22.74,0.14279999999999998,Credit Card
+API-68-53,2024-03-09,68,Chopping Board,API Products,West,4,12.99,8.44,0.0803,Credit Card
+API-69-28,2024-03-10,69,Ice Cream,API Products,Central,2,5.49,3.57,0.08689999999999999,Cash
+API-69-190,2024-03-10,69,IWC Ingenieur Automatic Steel,API Products,Central,1,4999.99,3249.99,0.09449999999999999,Cash
+API-69-183,2024-03-10,69,Green Oval Earring,API Products,Central,3,24.99,16.24,0.1518,Cash
+API-69-122,2024-03-10,69,iPhone 6,API Products,Central,2,299.99,194.99,0.0669,Cash
+API-69-122,2024-03-10,69,iPhone 6,API Products,Central,5,299.99,194.99,0.0669,Cash
+API-70-161,2024-03-11,70,Samsung Galaxy Tab White,API Products,North,5,349.99,227.49,0.182,Bank Transfer
+API-70-112,2024-03-11,70,TV Studio Camera Pedestal,API Products,North,3,499.99,324.99,0.08310000000000001,Bank Transfer
+API-70-130,2024-03-11,70,Realme XT,API Products,North,1,349.99,227.49,0.1151,Bank Transfer
+API-70-149,2024-03-11,70,Iron Golf,API Products,North,3,49.99,32.49,0.0653,Bank Transfer
+API-70-72,2024-03-11,70,Slotted Turner,API Products,North,5,8.99,5.84,0.1335,Bank Transfer
+API-71-133,2024-03-12,71,Samsung Galaxy S10,API Products,South,4,699.99,454.99,0.0559,PayPal
+API-71-180,2024-03-12,71,Dress Pea,API Products,South,2,49.99,32.49,0.17679999999999998,PayPal
+API-71-23,2024-03-12,71,Eggs,API Products,South,2,2.99,1.94,0.1105,PayPal
+API-71-115,2024-03-12,71,MotoGP CI.H1,API Products,South,5,14999.99,9749.99,0.0692,PayPal
+API-72-141,2024-03-13,72,Basketball Rim,API Products,East,4,39.99,25.99,0.0774,Credit Card
+API-72-46,2024-03-13,72,Plant Pot,API Products,East,5,14.99,9.74,0.0684,Credit Card
+API-72-61,2024-03-13,72,Hand Blender,API Products,East,2,34.99,22.74,0.1702,Credit Card
+API-72-38,2024-03-13,72,Rice,API Products,East,3,5.99,3.89,0.0929,Credit Card
+API-73-79,2024-03-14,73,Asus Zenbook Pro Dual Screen Laptop,API Products,West,3,1799.99,1169.99,0.1114,Cash
+API-73-111,2024-03-14,73,Selfie Stick Monopod,API Products,West,2,12.99,8.44,0.1912,Cash
+API-73-63,2024-03-14,73,Kitchen Sieve,API Products,West,4,7.99,5.19,0.1891,Cash
+API-73-120,2024-03-14,73,Vaseline Men Body and Face Lotion,API Products,West,5,9.99,6.49,0.13390000000000002,Cash
+API-73-129,2024-03-14,73,Realme X,API Products,West,1,299.99,194.99,0.0695,Cash
+API-73-191,2024-03-14,73,Rolex Cellini Moonphase,API Products,West,1,15999.99,10399.99,0.041100000000000005,Cash
+API-74-105,2024-03-15,74,Apple MagSafe Battery Pack,API Products,Central,1,99.99,64.99,0.17170000000000002,Bank Transfer
+API-74-130,2024-03-15,74,Realme XT,API Products,Central,4,349.99,227.49,0.1151,Bank Transfer
+API-74-41,2024-03-15,74,Tissue Paper Box,API Products,Central,1,2.49,1.62,0.1328,Bank Transfer
+API-74-36,2024-03-15,74,Protein Powder,API Products,Central,3,19.99,12.99,0.0759,Bank Transfer
+API-75-41,2024-03-16,75,Tissue Paper Box,API Products,North,1,2.49,1.62,0.1328,PayPal
+API-75-127,2024-03-16,75,Oppo K1,API Products,North,1,299.99,194.99,0.18289999999999998,PayPal
+API-75-73,2024-03-16,75,Spice Rack,API Products,North,2,19.99,12.99,0.1209,PayPal
+API-75-37,2024-03-16,75,Red Onions,API Products,North,2,1.99,1.29,0.099,PayPal
+API-76-108,2024-03-17,76,iPhone 12 Silicone Case with MagSafe Plum,API Products,South,3,29.99,19.49,0.13849999999999998,Credit Card
+API-76-78,2024-03-17,76,Apple MacBook Pro 14 Inch Space Grey,API Products,South,4,1999.99,1299.99,0.046900000000000004,Credit Card
+API-76-167,2024-03-17,76,300 Touring,API Products,South,1,28999.99,18849.99,0.0398,Credit Card
+API-76-177,2024-03-17,76,Black Women's Gown,API Products,South,3,129.99,84.49,0.1048,Credit Card
+API-76-152,2024-03-17,76,Tennis Racket,API Products,South,3,49.99,32.49,0.1961,Credit Card
+API-77-106,2024-03-18,77,Apple Watch Series 4 Gold,API Products,East,2,349.99,227.49,0.1202,Cash
+API-77-178,2024-03-18,77,Corset Leather With Skirt,API Products,East,2,89.99,58.49,0.16260000000000002,Cash
+API-77-91,2024-03-18,77,Sports Sneakers Off White & Red,API Products,East,1,119.99,77.99,0.049699999999999994,Cash
+API-78-171,2024-03-19,78,Pacifica Touring,API Products,West,4,31999.99,20799.99,0.1476,Bank Transfer
+API-78-120,2024-03-19,78,Vaseline Men Body and Face Lotion,API Products,West,3,9.99,6.49,0.13390000000000002,Bank Transfer
+API-78-181,2024-03-19,78,Marni Red & Black Suit,API Products,West,5,179.99,116.99,0.1902,Bank Transfer
+API-78-85,2024-03-19,78,Man Plaid Shirt,API Products,West,1,34.99,22.74,0.195,Bank Transfer
+API-79-18,2024-03-20,79,Cat Food,API Products,Central,3,8.99,5.84,0.0958,PayPal
+API-79-84,2024-03-20,79,Gigabyte Aorus Men Tshirt,API Products,Central,3,24.99,16.24,0.009399999999999999,PayPal
+API-79-193,2024-03-20,79,Watch Gold for Women,API Products,Central,1,799.99,519.99,0.1834,PayPal
+API-79-174,2024-03-20,79,Prada Women Bag,API Products,Central,1,599.99,389.99,0.1409,PayPal
+API-79-147,2024-03-20,79,Football,API Products,Central,3,17.99,11.69,0.051500000000000004,PayPal
+API-79-50,2024-03-20,79,Black Whisk,API Products,Central,2,9.99,6.49,0.1024,PayPal
+API-80-41,2024-03-21,80,Tissue Paper Box,API Products,North,2,2.49,1.62,0.1328,Credit Card
+API-80-13,2024-03-21,80,Bedside Table African Cherry,API Products,North,5,299.99,194.99,0.1909,Credit Card
+API-81-2,2024-03-22,81,Eyeshadow Palette with Mirror,API Products,South,3,19.99,12.99,0.1819,Cash
+API-81-36,2024-03-22,81,Protein Powder,API Products,South,5,19.99,12.99,0.0759,Cash
+API-81-18,2024-03-22,81,Cat Food,API Products,South,2,8.99,5.84,0.0958,Cash
+API-81-53,2024-03-22,81,Chopping Board,API Products,South,5,12.99,8.44,0.0803,Cash
+API-82-163,2024-03-23,82,Girl Summer Dress,API Products,East,1,19.99,12.99,0.192,Bank Transfer
+API-82-46,2024-03-23,82,Plant Pot,API Products,East,5,14.99,9.74,0.0684,Bank Transfer
+API-82-43,2024-03-23,82,Decoration Swing,API Products,East,3,59.99,38.99,0.1041,Bank Transfer
+API-82-107,2024-03-23,82,Beats Flex Wireless Earphones,API Products,East,4,49.99,32.49,0.057300000000000004,Bank Transfer
+API-82-136,2024-03-23,82,Vivo X21,API Products,East,3,499.99,324.99,0.1741,Bank Transfer
+API-83-163,2024-03-24,83,Girl Summer Dress,API Products,West,2,19.99,12.99,0.192,PayPal
+API-83-32,2024-03-24,83,Milk,API Products,West,1,3.49,2.27,0.1374,PayPal
+API-83-14,2024-03-24,83,Knoll Saarinen Executive Conference Chair,API Products,West,4,499.99,324.99,0.020099999999999996,PayPal
+API-83-170,2024-03-24,83,Durango SXT RWD,API Products,West,4,36999.99,24049.99,0.16440000000000002,PayPal
+API-83-49,2024-03-24,83,Black Aluminium Cup,API Products,West,3,5.99,3.89,0.1565,PayPal
+API-84-141,2024-03-25,84,Basketball Rim,API Products,Central,2,39.99,25.99,0.0774,Credit Card
+API-84-90,2024-03-25,84,Puma Future Rider Trainers,API Products,Central,5,89.99,58.49,0.042,Credit Card
+API-84-71,2024-03-25,84,Silver Pot With Glass Cap,API Products,Central,1,39.99,25.99,0.057,Credit Card
+API-85-157,2024-03-26,85,Party Glasses,API Products,North,4,19.99,12.99,0.11220000000000001,Cash
+API-85-47,2024-03-26,85,Table Lamp,API Products,North,2,49.99,32.49,0.0709,Cash
+API-86-114,2024-03-27,86,Kawasaki Z800,API Products,South,5,8999.99,5849.99,0.0977,Bank Transfer
+API-86-180,2024-03-27,86,Dress Pea,API Products,South,5,49.99,32.49,0.17679999999999998,Bank Transfer
+API-87-45,2024-03-28,87,House Showpiece Plant,API Products,East,5,39.99,25.99,0.0746,PayPal
+API-87-175,2024-03-28,87,White Faux Leather Backpack,API Products,East,2,39.99,25.99,0.152,PayPal
+API-87-44,2024-03-28,87,Family Tree Photo Frame,API Products,East,1,29.99,19.49,0.1487,PayPal
+API-88-58,2024-03-29,88,Fork,API Products,West,5,3.99,2.59,0.08070000000000001,Credit Card
+API-88-100,2024-03-29,88,Apple Airpods,API Products,West,1,129.99,84.49,0.15539999999999998,Credit Card
+API-89-30,2024-03-30,89,Kiwi,API Products,Central,4,2.49,1.62,0.1522,Cash
+API-89-101,2024-03-30,89,Apple AirPods Max Silver,API Products,Central,4,549.99,357.49,0.1367,Cash
+API-89-44,2024-03-30,89,Family Tree Photo Frame,API Products,Central,1,29.99,19.49,0.1487,Cash
+API-89-150,2024-03-30,89,Metal Baseball Bat,API Products,Central,2,29.99,19.49,0.19510000000000002,Cash
+API-89-150,2024-03-30,89,Metal Baseball Bat,API Products,Central,5,29.99,19.49,0.19510000000000002,Cash
+API-89-138,2024-03-30,89,Baseball Ball,API Products,Central,1,8.99,5.84,0.0171,Cash
+API-90-132,2024-03-31,90,Samsung Galaxy S8,API Products,North,2,499.99,324.99,0.1945,Bank Transfer
+API-90-180,2024-03-31,90,Dress Pea,API Products,North,4,49.99,32.49,0.17679999999999998,Bank Transfer
+API-90-83,2024-03-31,90,Blue & Black Check Shirt,API Products,North,2,29.99,19.49,0.1535,Bank Transfer
+API-90-176,2024-03-31,90,Women Handbag Black,API Products,North,5,59.99,38.99,0.11630000000000001,Bank Transfer
+API-90-94,2024-03-31,90,Longines Master Collection,API Products,North,3,1499.99,974.99,0.1724,Bank Transfer
+API-91-187,2024-04-01,91,Golden Shoes Woman,API Products,South,4,49.99,32.49,0.1393,PayPal
+API-91-52,2024-04-01,91,Carbon Steel Wok,API Products,South,2,29.99,19.49,0.0653,PayPal
+API-92-132,2024-04-02,92,Samsung Galaxy S8,API Products,East,1,499.99,324.99,0.1945,Credit Card
+API-92-187,2024-04-02,92,Golden Shoes Woman,API Products,East,3,49.99,32.49,0.1393,Credit Card
+API-92-51,2024-04-02,92,Boxed Blender,API Products,East,4,39.99,25.99,0.0726,Credit Card
+API-93-83,2024-04-03,93,Blue & Black Check Shirt,API Products,West,2,29.99,19.49,0.1535,Cash
+API-93-74,2024-04-03,93,Spoon,API Products,West,2,4.99,3.24,0.015300000000000001,Cash
+API-93-103,2024-04-03,93,Apple HomePod Mini Cosmic Grey,API Products,West,1,99.99,64.99,0.18100000000000002,Cash
+API-93-85,2024-04-03,93,Man Plaid Shirt,API Products,West,4,34.99,22.74,0.195,Cash
+API-93-13,2024-04-03,93,Bedside Table African Cherry,API Products,West,5,299.99,194.99,0.1909,Cash
+API-94-75,2024-04-04,94,Tray,API Products,Central,5,16.99,11.04,0.0748,Bank Transfer
+API-94-3,2024-04-04,94,Powder Canister,API Products,Central,4,14.99,9.74,0.0984,Bank Transfer
+API-94-155,2024-04-04,94,Classic Sun Glasses,API Products,Central,3,24.99,16.24,0.049400000000000006,Bank Transfer
+API-94-16,2024-04-04,94,Apple,API Products,Central,3,1.99,1.29,0.12619999999999998,Bank Transfer
+API-94-188,2024-04-04,94,Pampi Shoes,API Products,Central,4,29.99,19.49,0.1414,Bank Transfer
+API-95-133,2024-04-05,95,Samsung Galaxy S10,API Products,North,5,699.99,454.99,0.0559,PayPal
+API-95-23,2024-04-05,95,Eggs,API Products,North,2,2.99,1.94,0.1105,PayPal
+API-95-170,2024-04-05,95,Durango SXT RWD,API Products,North,4,36999.99,24049.99,0.16440000000000002,PayPal
+API-95-183,2024-04-05,95,Green Oval Earring,API Products,North,5,24.99,16.24,0.1518,PayPal
+API-95-133,2024-04-05,95,Samsung Galaxy S10,API Products,North,4,699.99,454.99,0.0559,PayPal
+API-95-140,2024-04-05,95,Basketball,API Products,North,4,14.99,9.74,0.07440000000000001,PayPal
+API-96-5,2024-04-06,96,Red Nail Polish,API Products,South,5,8.99,5.84,0.1144,Credit Card
+API-96-162,2024-04-06,96,Blue Frock,API Products,South,2,29.99,19.49,0.1213,Credit Card
+API-97-18,2024-04-07,97,Cat Food,API Products,East,1,8.99,5.84,0.0958,Cash
+API-97-41,2024-04-07,97,Tissue Paper Box,API Products,East,2,2.49,1.62,0.1328,Cash
+API-97-132,2024-04-07,97,Samsung Galaxy S8,API Products,East,4,499.99,324.99,0.1945,Cash
+API-98-180,2024-04-08,98,Dress Pea,API Products,West,5,49.99,32.49,0.17679999999999998,Bank Transfer
+API-98-48,2024-04-08,98,Bamboo Spatula,API Products,West,2,7.99,5.19,0.028399999999999998,Bank Transfer
+API-98-99,2024-04-08,98,Amazon Echo Plus,API Products,West,5,99.99,64.99,0.1207,Bank Transfer
+API-98-188,2024-04-08,98,Pampi Shoes,API Products,West,1,29.99,19.49,0.1414,Bank Transfer
+API-98-156,2024-04-08,98,Green and Black Glasses,API Products,West,4,34.99,22.74,0.0101,Bank Transfer
+API-98-24,2024-04-08,98,Fish Steak,API Products,West,5,14.99,9.74,0.042300000000000004,Bank Transfer
+API-99-18,2024-04-09,99,Cat Food,API Products,Central,3,8.99,5.84,0.0958,PayPal
+API-99-68,2024-04-09,99,Pan,API Products,Central,3,24.99,16.24,0.03,PayPal
+API-99-146,2024-04-09,99,Feather Shuttlecock,API Products,Central,1,5.99,3.89,0.029500000000000002,PayPal
+API-99-28,2024-04-09,99,Ice Cream,API Products,Central,3,5.49,3.57,0.08689999999999999,PayPal
+API-100-31,2024-04-10,100,Lemon,API Products,North,4,0.79,0.51,0.09699999999999999,Credit Card
+API-100-97,2024-04-10,100,Rolex Datejust,API Products,North,3,10999.99,7149.99,0.0373,Credit Card
